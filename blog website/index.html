@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page Title -->
+    <title>Blog website</title>
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="logo">Biotech Insights</div>
+            <p class="tagline">Science • Research • Innovation </p>
+            <!-- Search Bar -->
+            <input type="text" id="searchBar" placeholder="Search blog posts...">
+            <!-- Navigation Menu -->
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#blogs">Blogs</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Unlocking <span>the </span>future of life science </h1>
+            <p>Explore the world of biotechnology where innovation meets life. From gene editing to groundbreaking
+                medical discoveries, Biotech Insights brings you closer to the science shaping our future.</p>
+        </section>
+        <!-- Blog Section -->
+
+        <main id="blogs">
+            <!-- BLOG 1 -->
+            <section class="card">
+                <img src="img/crisper.jpg" alt="CRISPR gene editing">
+                <div>
+                    <h3>The CRISPR Revolution: Editing Life with Precision</h3>
+                    <p class="publish-date">by Biotech Insights on March 28, 2026</p>
+                    <p>In recent years, biotechnology has witnessed a groundbreaking innovation known as CRISPR.</p>
+                    <p class="extra-content">
+                        Short for Clustered Regularly Interspaced Short Palindromic Repeats, CRISPR is a powerful
+                        gene-editing tool that allows scientists to modify DNA with unprecedented accuracy. Originally
+                        discovered as a natural defence mechanism in bacteria, CRISPR enables organisms to detect and
+                        destroy viral DNA. Scientists have adapted this system to edit genes in plants, animals, and
+                        even humans. The implications are enormous. CRISPR has the potential to cure genetic disorders
+                        such as sickle cell anaemia, cystic fibrosis, and certain cancers. It is also being used to
+                        improve crop resilience, making agriculture more sustainable in the face of climate change.
+                        However, with great power comes great responsibility. Ethical concerns surrounding gene
+                        editing—especially in human embryos—continue to spark global debates. CRISPR is not just a
+                        scientific breakthrough; it is a turning point in how we understand and manipulate life itself.
+
+                    </p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </section>
+            <section class="comments">
+                <h3>Comments</h3>
+                <div class="comment-list"></div>
+                <input type="text" placeholder="Your Name" class="name">
+                <textarea placeholder="Your Comment" class="message"></textarea>
+                <button onclick="addComment(this)">Post Comment</button>
+            </section>
+
+            <!-- BLOG 2 -->
+
+            <section class="card">
+                <img src="img/Ai-in-Drug-Discovery.jpg" alt="Ai-in-Drug-Discovery">
+                <div>
+                    <h3>AI Meets Biotech: The Future of Drug Discovery</h3>
+                    <p class="publish-date">by Biotech Insights on April 1, 2026</p>
+                    <p>Artificial Intelligence is transforming the way new drugs are discovered.
+                    </p>
+                    <p class="extra-content">Traditional drug development is time-consuming and expensive, often taking
+                        over a decade to bring a single drug to market. AI algorithms can analyse massive biological
+                        datasets, identify potential drug targets, and predict how molecules will behave in the human
+                        body. This significantly reduce both time and cost. Biotech companies are increasingly
+                        integrating AI into their research pipelines, accelerating innovation and improving success
+                        rates. The fusion of AI and biotechnology is not just enhancing drug discovery—it is redefining
+                        the future of medicine.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </section>
+            <section class="comments">
+                <h3>Comments</h3>
+                <div class="comment-list"></div>
+                <input type="text" placeholder="Your Name" class="name">
+                <textarea placeholder="Your Comment" class="message"></textarea>
+                <button onclick="addComment(this)">Post Comment</button>
+            </section>
+
+            <!-- BLOG 3 -->
+
+            <section class="card">
+                <img src="img/microbiome.jpeg" alt="microbiome">
+                <div>
+                    <h3>The Invisible Allies: How Microbes Shape Our Health</h3>
+                    <p class="publish-date">by Biotech Insights on April 18, 2026</p>
+                    <p>When we think of microbes, we often associate them with disease. However, the human body is home
+                        to trillions of microorganisms that play a crucial role in maintaining health.
+
+                    </p>
+                    <p class="extra-content">The gut microbiome, for instance, helps in digestion, vitamin synthesis,
+                        and immune system regulation. A balanced microbial community can protect against harmful
+                        pathogens and even influence mental health through the gut-brain axis. Recent research shows
+                        that disruptions in microbiota are linked to conditions like obesity, diabetes, and autoimmune
+                        diseases. This has led to growing interest in probiotics and microbiome-based therapies.
+                        Understanding our microbial companions is reshaping modern medicine, moving from treatment to
+                        prevention and personalized healthcare.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </section>
+            <section class="comments">
+                <h3>Comments</h3>
+                <div class="comment-list"></div>
+                <input type="text" placeholder="Your Name" class="name">
+                <textarea placeholder="Your Comment" class="message"></textarea>
+                <button onclick="addComment(this)">Post Comment</button>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer Section -->
+
+    <footer id="footer">
+        <p>© 2026 Biotech Insights</p>
+        <div class="social">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Facebook</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
